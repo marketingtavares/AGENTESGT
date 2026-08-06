@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agentes GT · Central de Agentes para Social Media</title>
+  <meta name="description" content="Escolha o agente de IA ideal para a social media da sua loja e vá direto para o GPT personalizado." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark">GT</div>
+        <div class="brand-text">
+          <strong>Agentes GT</strong>
+          <span>Central de agentes de IA para Social Media</span>
+        </div>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="hero-badge">✨ Feito para as lojas</span>
+        <h1>Escolha o agente certo e comece a criar em segundos</h1>
+        <p class="hero-sub">
+          Cada card abaixo é um agente de IA personalizado para uma função da social media.
+          Encontre o que mais combina com o que você precisa e vá direto para o GPT dele.
+        </p>
+
+        <div class="controls">
+          <div class="search-wrap">
+            <span class="search-icon">🔎</span>
+            <input type="search" id="searchInput" placeholder="Buscar agente por nome ou função..." aria-label="Buscar agente" />
+          </div>
+        </div>
+
+        <div class="filters" id="filters"></div>
+      </div>
+    </section>
+
+    <section class="grid-section">
+      <div class="container">
+        <div class="cards-grid" id="cardsGrid"></div>
+        <p class="empty-state" id="emptyState" hidden>Nenhum agente encontrado. Tente outro termo. 🙂</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Agentes GT · Central interna de agentes de IA para as lojas</p>
+    </div>
+  </footer>
+
+  <script src="agents.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
